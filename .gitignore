@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Virtual environments
+.venv
+.venv/
+venv/
+ENV/
+
+# Streamlit - NUNCA suba as senhas do secrets
+.streamlit/secrets.toml
+
+# Arquivos temporários criados nos testes
+temp_*
+*.csv
+*.xlsx
+*.xls
